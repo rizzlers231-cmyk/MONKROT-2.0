@@ -1,0 +1,9 @@
+{
+  "name": "monkrot-jungle",
+  "version": "1.0.0",
+  "description": "Monkrot Jungle 3D, a multiplayer gorilla smash game",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
